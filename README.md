@@ -8,7 +8,7 @@ I am a senior at Bob Jones High School in Madison, Alabama, with interests in da
 
 * 🌍  I'm based in United States
 * ✉️  You can contact me at [suhaspasupuleti23@gmail.com](mailto:suhaspasupuleti23@gmail.com)
-* 🚀  I'm currently working on [Velocity](http://https://velocityai.b12sites.com/)
+* 🚀  I'm currently working on [Velocify](http://https://velocifyai.b12sites.com/)
 * 🧠  I'm currently learning Core Data Science skills and AI certifications
 
 <p align="left">
